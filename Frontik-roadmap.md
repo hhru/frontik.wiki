@@ -10,7 +10,7 @@ raise HTTPErrorWithContent(400)
 
 ### 2. Удалить MicroHandler.
 
-Объединить MicroHandler и PageHandler — разделение по факту не нужно.
+Объединить MicroHandler и PageHandler — разделение по факту не нужно, это упростит логику.
 
 ### 3. fail_on_error -> fail_fast
 
